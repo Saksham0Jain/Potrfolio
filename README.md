@@ -2,8 +2,8 @@ Welcome to my portfolio. This repository introduces me, my educational backgroun
 
 [Introduction](introduction.md) — A short introduction about me.
 [Education](education.md) — My academic background.
-[Skills](skills.md) — Technical and non-technical skills.
-[Projects](projects.md) — Projects I have completed and ideas I plan to build.
+[Skills](skills.md) — Technical skills.
+[Projects](projects.md) — Projects I have completed .
 [Interests](interests.md) — Topics and activities I am interested in.
 [Goals](goals.md) — My current learning goals and open-source aspirations.
 
